@@ -1,0 +1,17 @@
+html {
+    background-color: rgb(180, 255, 167);  
+}
+
+.header {
+    background-image: url(images/3-fruit.jpg);
+    height: 300px;
+    background-size: cover;
+}
+
+.site-id {
+    background-color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    border-top-width: 6px;
+    border-top-color: brown;
+    border-top-style: solid;
+}

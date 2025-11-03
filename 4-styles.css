@@ -1,0 +1,11 @@
+html {
+    background-color: rgb(171, 173, 243);
+}
+
+.header {
+    background-color: rgb(220, 220, 220);
+    background-image: url(images/4-uwm-hero.jpg);
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    padding-bottom: 425px;
+}
